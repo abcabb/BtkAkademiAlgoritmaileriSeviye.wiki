@@ -62,6 +62,8 @@ n! fonksiyonu, n^n fonksiyonun altında kaldığı için, O(n^n), n! olabilir.
 
 KANITI 
 
+![image](https://github.com/user-attachments/assets/f4216c49-472c-4cec-89b9-caa15c8836c1)
+
 ![image](https://github.com/user-attachments/assets/6ac05581-d1de-4301-82e6-186edb86ad4d)
 
 En iyi durum sabit zamanlı durumken en kötü durum faktöriyel diyebiliriz 
