@@ -1,0 +1,1 @@
+https://github.com/abcabb/BtkAkademiAlgoritmaileriSeviye/commit/e4784704645205f6825fd2de8dc35e8746a98934#commitcomment-144448926
