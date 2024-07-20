@@ -1,7 +1,7 @@
 Big-Oh Notation temelde, Algoritmaların hangisinin en verimli olduğu noktasında bir karşılaştırma yapmamıza yarar. Big(O) Notation ile Time ve Space Complexity karşılaştırılıp hesaplanabilir.
 
 
-Bir süre sonra, g(n) fonksiyonu f(n) fonksiyonun üst sınırı haline gelir. Yani g(n) o  zaman Algoritmanın en kötü sonuncu verdiği andır.
+Bir süre sonra, g(n) fonksiyonu f(n) fonksiyonun üst sınırı haline gelir. Yani g(n) o  zaman Algoritmanın en kötü sonuncu verdiği andır. Yani bu sonuç Time veya Space Complexity açısından da olabilir.
 
 ![image](https://github.com/user-attachments/assets/fb29cb97-4e97-4d0d-abba-7a307920b4f1)
 
