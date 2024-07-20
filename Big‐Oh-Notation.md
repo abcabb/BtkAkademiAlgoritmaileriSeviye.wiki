@@ -31,6 +31,8 @@ Ortalama Durum(Avarage Case) bakılabilir. Teta ile ifade edilir.
 
 Big(O) Notasyonu'nu gösterirken genellikle en kötü duruma bakılır. Bunun için fonksiyon içerisindeki Katsayıları ve Sabit sayıları görmezden gelerek Big(O) Notasyonunu bulabiliriz.
 
+## Big(O) Notation Kuralları
+
 ![image](https://github.com/user-attachments/assets/611558b8-edeb-4607-93a1-c0a8c90d854a)
 Yani bu fonksiyonların büyümesinde baskın olan faktörün 'n' olduğunu söyleyebiliriz.
 
