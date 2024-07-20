@@ -20,7 +20,7 @@ Yani yürütme zamanı analizi yapıldığında n^3, 5n, 3 gibi ifadelerden en b
 ![image](https://github.com/user-attachments/assets/48026f58-4154-4404-b488-38e09937fa06)
 
 Algoritmalar, analiz edilirken En Kötü Durum(Worst Case) bakılır. Bu Big(O) ile ifade edilir.
-> En İyi Durum(Best Case) bakılabilir. Omega ile ifade edilir.
+En İyi Durum(Best Case) bakılabilir. Omega ile ifade edilir.
 
-> Ortalama Durum(Avarage Case) bakılabilir. Teta ile ifade edilir.
+Ortalama Durum(Avarage Case) bakılabilir. Teta ile ifade edilir.
 ![image](https://github.com/user-attachments/assets/a2f64f8c-30cf-4312-95db-fd793f32b898)
