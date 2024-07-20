@@ -31,3 +31,7 @@ Big(O) Notasyonu'nu gösterirken genellikle en kötü duruma bakılır. Bunun i�
 
 ![image](https://github.com/user-attachments/assets/611558b8-edeb-4607-93a1-c0a8c90d854a)
 Yani bu fonksiyonların büyümesinde baskın olan faktörün 'n' olduğunu söyleyebiliriz.
+
+![image](https://github.com/user-attachments/assets/6e6622b7-48a9-4f21-a93c-e6f9ca4bed1a)
+
+Böylece 1'in logaritmik fonksiyondan ; logaritmik fonksiyonun da doğrusal fonksiyondan daha küçük olduğunu öğrendik.
