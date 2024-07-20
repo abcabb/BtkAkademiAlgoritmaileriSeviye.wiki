@@ -14,6 +14,8 @@ Big-Oh 'da dikkat edilmesi gereken girdinin büyüdüğünde Çalışma Süresin
 
 Yani yürütme zamanı analizi yapıldığında n^3, 5n, 3 gibi ifadelerden en büyük olanı yani n^3 dikkate alınarak O(n^3) olarak ifade edilir.
 
+### Çalışma Zamanı Analizi
+
 ![image](https://github.com/user-attachments/assets/84ba92df-3e0d-4470-8b18-f6fb800fcd7e)
 
 
@@ -34,4 +36,4 @@ Yani bu fonksiyonların büyümesinde baskın olan faktörün 'n' olduğunu söy
 
 ![image](https://github.com/user-attachments/assets/6e6622b7-48a9-4f21-a93c-e6f9ca4bed1a)
 
-Böylece 1'in logaritmik fonksiyondan ; logaritmik fonksiyonun da doğrusal fonksiyondan daha küçük olduğunu öğrendik.
+Böylece 1'in logaritmik fonksiyondan ; logaritmik fonksiyonun da doğrusal fonksiyondan daha küçük olduğunu öğrendik. Yani büyüdükçe verim düşer. Bu hem Space hem Time için olabilir.
