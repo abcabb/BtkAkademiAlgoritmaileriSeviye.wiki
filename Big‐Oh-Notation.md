@@ -39,3 +39,34 @@ Yani bu fonksiyonların büyümesinde baskın olan faktörün 'n' olduğunu söy
 ![image](https://github.com/user-attachments/assets/6e6622b7-48a9-4f21-a93c-e6f9ca4bed1a)
 
 Böylece 1'in logaritmik fonksiyondan ; logaritmik fonksiyonun da doğrusal fonksiyondan daha küçük olduğunu öğrendik. Yani büyüdükçe verim düşer. Bu hem Space hem Time için olabilir.
+
+Örnek 
+![image](https://github.com/user-attachments/assets/949d6796-2a72-437d-997c-ac605a4730bf)
+
+n^2, O(n) fonksiyonunu aşacağı için n^2 O(n) ile "Sınırlandırılamaz". Yani n^2 ifadesi O(n) olamaz.
+![image](https://github.com/user-attachments/assets/d022e04a-fc6f-49b6-830f-fac5c3ba6f6e)
+
+![image](https://github.com/user-attachments/assets/b24dddc6-4d2b-4f64-8368-497f14deb7a5)
+Bu örnek de tabii ki basit ve doğru
+
+Dolayısıyla şu çıkarımda bulunabiliriz 
+
+![image](https://github.com/user-attachments/assets/b23f50d9-978c-487f-8931-449be2d0fb86)
+
+### Örnek 
+![image](https://github.com/user-attachments/assets/bba43efe-597d-4ac9-a1a1-afe3df4b91cf)
+
+![image](https://github.com/user-attachments/assets/a56728a5-f829-4a6c-9968-b049124ff436)
+
+n! fonksiyonu, n^n fonksiyonun altında kaldığı için, O(n^n), n! olabilir.
+
+KANITI 
+
+![image](https://github.com/user-attachments/assets/6ac05581-d1de-4301-82e6-186edb86ad4d)
+
+En iyi durum sabit zamanlı durumken en kötü durum faktöriyel diyebiliriz 
+
+![image](https://github.com/user-attachments/assets/02659bfd-b8c1-4d4d-b54a-eea654ab70a3)
+Sabit zaman, girdi boyutu ne kadar büyürse büyüsün hep sabit.
+![image](https://github.com/user-attachments/assets/557f9046-c423-494f-bc68-f17a4281f08e)
+
