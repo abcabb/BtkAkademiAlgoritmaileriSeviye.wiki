@@ -1,4 +1,4 @@
-Big-Oh Notation temelde, Algoritmaların hangisinin en verimli olduğu noktasında bir karşılaştırma yapmamıza yarar. Big(O) Notation, Algoritmaların Maliyetini yani Algoritmanın kaç adımda yapılabildiğini karşılaştırılıp hesaplanmasında kullanılır.
+Big-Oh Notation temelde, Algoritmaların hangisinin en verimli olduğu noktasında bir karşılaştırma yapmamıza yarar. Big(O) Notation ile Time ve Space Complexity karşılaştırılıp hesaplanabilir.
 
 
 Bir süre sonra, g(n) fonksiyonu f(n) fonksiyonun üst sınırı haline gelir. Yani g(n) o  zaman Algoritmanın en kötü sonuncu verdiği andır.
