@@ -90,6 +90,13 @@ Bir örnek daha
 
 Burada Big(O)'nun O(log(n)) olmasının sebebi, i sayısının her seferinde k'dan büyük veya eşit oluncaya kadar kendini ikiye katlaması. En sonunda 2^k tipinde bir ifade büyük veya eşit olur ve buradan da döngünün log2(n) kere döndüğünü görürüz. Buradan da Big(O), O(log(n)) olur.
 
-![image](https://github.com/user-attachments/assets/582bf9bf-5734-4b7c-99b2-9709fb438f10)
+![image](https://github.com/user-attachments/assets/be27ee3b-2149-4ddc-b61f-3f2c0d107fa1)
+
+while döngüsünden normal şartlarda 'n' tane işlem tekrarı gelecekti çünkü i=1'den başlayıp n'e küçük eşit olana kadar gidiyordu.
+
+Ancak i'nin tekil artmadığını görünce döngünün kaç kez döndüğünü bir daha hesaplamak zorunda kaldık. i, her seferinde 2 kat artıyor bu da i=2^k dememize yaradı ve işlemleri yapınca log içeren bir ifade bulduk ve döngünün içerisindeki ifadelerle birlikte while ifadesinin bir kere fazla olmakla beraber log2(n) kere döndüğünü gördük. En kapsayıcı ifade log2(n) olduğu için Big(O) Notasyonu O(log(n)) oldu.
+
+Buradan da tekrardan, iki katlı veya bölümlü giden döngü sayıları gördük mü oradan logaritmik bir ifade çıkacağını hatırlamış olduk
  
-![image](https://github.com/user-attachments/assets/928d2e01-6b13-495d-ab6f-bc77b1659729)
+![image](https://github.com/user-attachments/assets/90fdebd3-0a0f-4f62-a3bb-ded374dcb94d)
+
