@@ -88,4 +88,8 @@ Bir örnek daha
 
 ![image](https://github.com/user-attachments/assets/948f694d-7f38-4770-ab7c-8f30cf96e5ac)
 
-Daha önce bahsettiğimiz gibi, bir ifade ikiye bölünüyorsa veya çarpılıyorsa yani katlanıyorsa logaritmik bir ifadeden bahsediyoruz.
+Burada Big(O)'nun O(log(n)) olmasının sebebi, i sayısının her seferinde k'dan büyük veya eşit oluncaya kadar kendini ikiye katlaması. En sonunda 2^k tipinde bir ifade büyük veya eşit olur ve buradan da döngünün log2(n) kere döndüğünü görürüz. Buradan da Big(O), O(log(n)) olur.
+
+![image](https://github.com/user-attachments/assets/582bf9bf-5734-4b7c-99b2-9709fb438f10)
+ 
+![image](https://github.com/user-attachments/assets/928d2e01-6b13-495d-ab6f-bc77b1659729)
