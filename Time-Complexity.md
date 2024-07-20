@@ -45,7 +45,7 @@ Toplam(cost * time) -> T(n) ifadesini buluruz. Yani TimeComplexity Analizi bulun
 
 
 
-Koşul İfadesi (İf-Else) İçeren yerlerde Time Complexity (T(n)) hesaplarken İf() yapısının en karmaşık yolu dikkate alınır. Yani İf() koşulu sağlanıyorsa "c2" ve sağlanmıyorsa "c3" maaliyetleri varsa, maliyet hesabına Max(c2,c3) alınır 
+Koşul İfadesi (İf-Else) İçeren yerlerde Time Complexity (T(n)) hesaplarken İf() yapısının en karmaşık yolu dikkate alınır. Yani İf() koşulu sağlanıyorsa "c2" ve sağlanmıyorsa "c3" maaliyetleri varsa, maliyet hesabına Max(c2,c3) alınır. Burada çözümde küçük bir hata yapmışım. Time Complexity T(), T(n) olarak değil de T(A.Length) olarak belirtilmeliydi. Çünkü T() sonucunu değiştiren eleman A.Length'dir. 
 
 ![image](https://github.com/user-attachments/assets/648cf38d-1df7-496c-8e46-3a9d8466c48c)
 
