@@ -1,1 +1,7 @@
-https://github.com/abcabb/BtkAkademiAlgoritmaileriSeviye/commit/e4784704645205f6825fd2de8dc35e8746a98934#commitcomment-144448926
+Time Complexty'yi
+* Algoritmanın Girdisi(n)
+ve
+* Algoritmanın Dayandığı Paradigma(Algoritma)
+ikilisi etkiler .
+
+![image](https://github.com/user-attachments/assets/6321759a-a5fc-4acc-a6a7-e1b2d4031403)
