@@ -72,3 +72,20 @@ En iyi durum sabit zamanlı durumken en kötü durum faktöriyel diyebiliriz
 Sabit zaman, girdi boyutu ne kadar büyürse büyüsün hep sabit.
 ![image](https://github.com/user-attachments/assets/557f9046-c423-494f-bc68-f17a4281f08e)
 
+### Teta Notasyonu (Average Case)
+
+![image](https://github.com/user-attachments/assets/bc272486-e1e8-4cb6-88c8-55bd13589816)
+
+### Omega Notasyonu (Best Case)
+
+![image](https://github.com/user-attachments/assets/456c3503-51f2-4488-bfb8-a27437073d62)
+
+Asimptotik Analiz Örnek
+
+![image](https://github.com/user-attachments/assets/ba9e7e97-2b3c-4f42-adc8-f7ed8b6d22c8)
+
+Bir örnek daha 
+
+![image](https://github.com/user-attachments/assets/948f694d-7f38-4770-ab7c-8f30cf96e5ac)
+
+Daha önce bahsettiğimiz gibi, bir ifade ikiye bölünüyorsa veya çarpılıyorsa yani katlanıyorsa logaritmik bir ifadeden bahsediyoruz.
