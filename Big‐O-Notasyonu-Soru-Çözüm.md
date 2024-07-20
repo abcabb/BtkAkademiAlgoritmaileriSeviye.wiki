@@ -5,3 +5,5 @@
 ### İterasyon Metodu
 
 ![image](https://github.com/user-attachments/assets/d1f60e8d-5625-4963-86e1-62cfbcdc28a9)
+
+Yani, T(n) ifadesi çalıştığında O(n*log(n)) 'li bir Zaman Karmaşıklığında çözümlenir.
