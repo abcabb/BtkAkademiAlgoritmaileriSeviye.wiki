@@ -1,0 +1,1 @@
+Big-Oh Notation temelde, Algoritmaların hangisinin en verimli olduğu noktasında bir karşılaştırma yapmamıza yarar. Big(O) Notation, Algoritmaların Maliyetini yani Algoritmanın kaç adımda yapılabildiğini karşılaştırılıp hesaplanmasında kullanılır.
